@@ -61,7 +61,14 @@ Obsidian 错题本（Mistake Notebook）：一道错题一条笔记，答案自�
 </td>
 </tr>
 <td width="50%">
-  
+
+### ✨ [SciFig-Master](https://github.com/Adobiz/scifig-master)
+
+Publication-grade scientific figure Agent Skill & Python/SVG toolchain | 面向 AI Agent 的投稿级科研绘图框架（物理毫米画布 · 轴对齐 · 硬质检 · 审美主题包）
+
+</td>
+<td width="50%">
+
 ### 🧪 更多点子产出中  
 这里经常会出现一些奇怪但有用的项目。  
 也许是工具，也许是 AI，也许是某种突然冒出来的脑洞。
