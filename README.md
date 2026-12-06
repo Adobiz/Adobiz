@@ -33,13 +33,13 @@
 <tr>
 <td width="50%">
 
-### 🛠️ [Nano Cloud](https://github.com/Adobiz/nano-cloud)
+### 📎 [Nano Cloud](https://github.com/Adobiz/nano-cloud)
 基于 Cloudflare Workers、R2 和 D1 的轻量自托管网盘
 
 </td>
 <td width="50%">
   
-### 🛠️ [PI Drive Hub](https://github.com/Adobiz/Pi-Drive-Hub)
+### ☁️ [PI Drive Hub](https://github.com/Adobiz/Pi-Drive-Hub)
 
 PI Drive Hub 是一款轻量级云聚合器，专为国内中国云存储设计。它将百度网盘、夸克网盘和123云盘无缝集成到一个统一的界面中，提供了一站式的便捷服务。
 
@@ -62,14 +62,14 @@ Obsidian 错题本（Mistake Notebook）：一道错题一条笔记，答案自�
 </tr>
 <td width="50%">
 
-### ✨ [SciFig-Master](https://github.com/Adobiz/scifig-master)
+### 🧪 [SciFig-Master](https://github.com/Adobiz/scifig-master)
 
 Publication-grade scientific figure Agent Skill & Python/SVG toolchain | 面向 AI Agent 的投稿级科研绘图框架（物理毫米画布 · 轴对齐 · 硬质检 · 审美主题包）
 
 </td>
 <td width="50%">
 
-### 🧪 更多点子产出中  
+### 🔨 更多点子产出中  
 这里经常会出现一些奇怪但有用的项目。  
 也许是工具，也许是 AI，也许是某种突然冒出来的脑洞。
 
